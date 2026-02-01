@@ -22,7 +22,9 @@ class Program
 
                 Today's Work Status:
                 - Completed module A
+
                 - Fixed bug in login
+
                 - Working on email feature
 
                 Regards,
